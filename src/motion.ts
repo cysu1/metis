@@ -17,11 +17,11 @@ export class Entrances {
 		this.since.set(key, start);
 		if (now - start < ENTER_MS) {
 			el.addClass("mt-in");
-			el.style.animationDelay = `${Math.round(start - now)}ms`;
+			el.setCssStyles({ animationDelay: `${Math.round(start - now)}ms` });
 		} else {
 			// Pictures are kept and put back on every redraw; the class would play again each time.
 			el.removeClass("mt-in");
-			el.style.animationDelay = "";
+			el.setCssStyles({ animationDelay: "" });
 		}
 		return el;
 	}

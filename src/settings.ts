@@ -49,17 +49,19 @@ export class MetisSettingTab extends PluginSettingTab {
 		const offer = () => {
 			const best = suggestion();
 			row.addButton((b) =>
-				b.setButtonText(`Download ${best.name}`).onClick(async () => {
-					b.setDisabled(true);
-					try {
-						await download(best.name, (share) => b.setButtonText(`${Math.round(share * 100)}%`));
-						await update({ localModel: best.name });
-						new Notice("The model is ready.");
-						this.display();
-					} catch (err) {
-						new Notice(`Metis: ${describeError(err)}`, 8000);
-						b.setButtonText(`Download ${best.name}`).setDisabled(false);
-					}
+				b.setButtonText(`Download ${best.name}`).onClick(() => {
+					void (async () => {
+						b.setDisabled(true);
+						try {
+							await download(best.name, (share) => b.setButtonText(`${Math.round(share * 100)}%`));
+							await update({ localModel: best.name });
+							new Notice("The model is ready.");
+							this.display();
+						} catch (err) {
+							new Notice(`Metis: ${describeError(err)}`, 8000);
+							b.setButtonText(`Download ${best.name}`).setDisabled(false);
+						}
+					})();
 				}),
 			);
 			return `There is no model on this computer yet. ${best.name} suits ${memoryGb()} GB of memory, the download is about ${best.gb} GB.`;
@@ -155,7 +157,7 @@ export class MetisSettingTab extends PluginSettingTab {
 				.setValue(s.instructions)
 				.onChange((v) => {
 					say(v.length);
-					return update({ instructions: v });
+					void update({ instructions: v });
 				});
 		});
 		new Setting(el)

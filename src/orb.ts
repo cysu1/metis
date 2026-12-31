@@ -389,7 +389,7 @@ export class VoiceOrb {
 			gl.uniform1f(u.fine, D * clamp(thick / dpr - 0.9, 0, 1));
 			gl.uniform3fv(u.deep, this.rgb(style.outlineColor));
 			gl.uniform3fv(u.col, this.rgb(style.color));
-			gl.uniform3fv(u.light, this.rgb(style.textDecorationColor));
+			gl.uniform3fv(u.light, this.rgb(style.caretColor));
 			gl.uniform4fv(u.pos, pos);
 			gl.uniformMatrix3fv(u.dir, false, dir);
 			gl.uniform4fv(u.lo, lo);
@@ -506,7 +506,7 @@ export class FormIcon {
 			});
 			line.setAttribute("d", `M${points.join("L")}Z`);
 		});
-		this.knots.style.opacity = String(clamp(1 - k * 3, 0, 1));
+		this.knots.setCssStyles({ opacity: String(clamp(1 - k * 3, 0, 1)) });
 	}
 }
 
@@ -516,7 +516,7 @@ export function thinkingRow(thread: HTMLElement, orb: VoiceOrb | null, text: str
 	if (orb) {
 		orb.set("think");
 		orb.el.removeClass("mt-in", "is-small");
-		orb.el.style.animationDelay = "";
+		orb.el.setCssStyles({ animationDelay: "" });
 		row.append(orb.el);
 	}
 	return row.createSpan({ text });

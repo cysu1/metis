@@ -1,3 +1,5 @@
+<img src="docs/logo.svg" alt="Metis" width="72" height="72">
+
 # Metis
 
 Metis helps you learn from your own Obsidian notes. It explains what you wrote, asks you about it, tells you why an answer is wrong, and comes back to what was still shaky.

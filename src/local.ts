@@ -14,8 +14,12 @@ import { PlainError } from "./errors";
 import { SHAPES, ShapeReader, type ShapeName } from "./shapes";
 
 const HOST = "http://127.0.0.1:11434";
-/** Ollama on this computer. Obsidian's requestUrl can't stream, and nothing here crosses the network. */
-const ollama = (path: string, init?: RequestInit) => fetch(`${HOST}${path}`, init);
+/**
+ * Ollama on this computer. Streaming is required here: answers appear word by word, the download shows
+ * progress, and the idle timeout reads the open stream. Obsidian's requestUrl returns the whole body at
+ * once and cannot stream, so the streaming fetch stays. The address is 127.0.0.1; nothing crosses the network.
+ */
+const ollama = (path: string, init?: RequestInit) => window.fetch(`${HOST}${path}`, init);
 const APP = "/Applications/Ollama.app";
 const GB = 1024 ** 3;
 /** A model stays in memory this long after its last answer. */

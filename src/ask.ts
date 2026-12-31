@@ -299,7 +299,7 @@ export class Ask {
 	/** Returns true when the key was handled. */
 	onKey(e: KeyboardEvent): boolean {
 		if (e.isComposing) return false;
-		if (nodeOf(e)?.instanceOf(HTMLTextAreaElement)) {
+		if (nodeOf(e) instanceof HTMLTextAreaElement) {
 			if (e.key === "Enter" && !e.shiftKey) {
 				e.preventDefault();
 				this.submit();

@@ -290,8 +290,7 @@ export class BoardView extends ItemView implements Surroundings {
 				for (const [k, v] of Object.entries({ x1: l.from.spot.x, y1: l.from.spot.y, x2: l.to.spot.x, y2: l.to.spot.y })) l.path.setAttribute(k, String(v));
 				l.word = word(l.from.spot, l.to.spot, this.topics.map((t) => t.spot), this.lines.flatMap((o) => o.word ?? []));
 				const box = layer.createDiv("mt-board-at is-word");
-				box.style.left = `${l.word.x}px`;
-				box.style.top = `${l.word.y}px`;
+				box.setCssStyles({ left: `${l.word.x}px`, top: `${l.word.y}px` });
 				l.el = box.createEl("button", { cls: "mt-board-word mt-in", text: l.relation, attr: { type: "button" } });
 				l.el.onclick = () => this.choose(l);
 				l.el.onfocus = () => this.show(l.el!);
@@ -305,8 +304,7 @@ export class BoardView extends ItemView implements Surroundings {
 		this.topics.forEach((t, i) => {
 			if (!t.el) {
 				const box = layer.createDiv("mt-board-at");
-				box.style.left = `${t.spot.x}px`;
-				box.style.top = `${t.spot.y}px`;
+				box.setCssStyles({ left: `${t.spot.x}px`, top: `${t.spot.y}px` });
 				t.el = box.createEl("button", { cls: `mt-board-topic mt-in${i ? "" : " is-centre"}`, attr: { type: "button" } });
 				t.el.createSpan();
 				t.el.onclick = () => this.choose(t);
@@ -347,7 +345,7 @@ export class BoardView extends ItemView implements Surroundings {
 
 	private apply(smooth: boolean) {
 		this.layer.toggleClass("is-smooth", smooth);
-		this.layer.style.transform = `translate(${this.at.x}px, ${this.at.y}px) scale(${this.at.k})`;
+		this.layer.setCssStyles({ transform: `translate(${this.at.x}px, ${this.at.y}px) scale(${this.at.k})` });
 	}
 
 	private whole(smooth = true) {
@@ -505,7 +503,7 @@ export class BoardView extends ItemView implements Surroundings {
 		if (this.md) this.removeChild(this.md);
 		this.md = this.addChild(new Component());
 		const inside = talk.contains(talk.ownerDocument.activeElement);
-		const writing = inside && talk.ownerDocument.activeElement?.instanceOf(HTMLTextAreaElement) ? talk.ownerDocument.activeElement : null;
+		const writing = inside && talk.ownerDocument.activeElement instanceof HTMLTextAreaElement ? talk.ownerDocument.activeElement : null;
 		const cursor = writing ? ([writing.selectionStart, writing.selectionEnd] as const) : null;
 		const scroll = side.scrollTop;
 		const follow = inside || side.scrollHeight - scroll - side.clientHeight < 80;

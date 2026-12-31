@@ -521,7 +521,7 @@ export class Quiz {
 	onKey(e: KeyboardEvent): boolean {
 		// Enter that only confirms a word in an input method is not meant for us.
 		if (e.isComposing) return false;
-		if (nodeOf(e)?.instanceOf(HTMLTextAreaElement)) {
+		if (nodeOf(e) instanceof HTMLTextAreaElement) {
 			if (e.key === "Enter" && !e.shiftKey) {
 				e.preventDefault();
 				this.submitTyped();

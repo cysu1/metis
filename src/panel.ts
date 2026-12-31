@@ -110,7 +110,7 @@ export class MetisPanel extends Component implements Surroundings {
 		// How far Obsidian's floating bar reaches up on the phone; only views know that.
 		const view = this.view();
 		const bar = TOUCH && view instanceof ItemView ? getComputedStyle(view.contentEl).getPropertyValue("--view-bottom-spacing").trim() : "";
-		root.style.setProperty("--mt-bar", bar || (TOUCH && root.ownerDocument.querySelector(".mobile-navbar") ? "72px" : "0px"));
+		root.setCssProps({ "--mt-bar": bar || (TOUCH && root.ownerDocument.querySelector(".mobile-navbar") ? "72px" : "0px") });
 	}
 
 	// ── Opening and closing ──────────────────────────────────────────────
@@ -329,7 +329,7 @@ export class MetisPanel extends Component implements Surroundings {
 		this.md = this.addChild(new Component());
 		const scroll = panel.scrollTop;
 		const focused = panel.contains(panel.ownerDocument.activeElement);
-		const writing = focused && panel.ownerDocument.activeElement?.instanceOf(HTMLTextAreaElement) ? panel.ownerDocument.activeElement : null;
+		const writing = focused && panel.ownerDocument.activeElement instanceof HTMLTextAreaElement ? panel.ownerDocument.activeElement : null;
 		const cursor = writing ? ([writing.selectionStart, writing.selectionEnd] as const) : null;
 		// The panel grows with the conversation; only at its full height does it begin to scroll.
 		const before = this.height?.now ?? 0;

@@ -440,8 +440,8 @@
 .mt-help a:not(#_) { color: var(--text-normal); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 
 /* Metis in space: src/orb.ts reads three colours from here. Far away, in the middle, and where light falls on it */
-.mt-orb canvas:not(#_) { outline: 0 solid var(--mt-w1); text-decoration-color: var(--mt-w3); }
-.theme-dark .mt-orb canvas:not(#_) { text-decoration-color: color-mix(in oklab, var(--mt-w3) 55%, #fff); }
+.mt-orb canvas:not(#_) { outline: 0 solid var(--mt-w1); caret-color: var(--mt-w3); }
+.theme-dark .mt-orb canvas:not(#_) { caret-color: color-mix(in oklab, var(--mt-w3) 55%, #fff); }
 .mt-orb:not(#_) { height: clamp(180px, 34vh, 290px); }
 .mt-orb.is-small:not(#_) { height: 48px; }
 .mt-page.is-calm .mt-orb.is-small:not(#_) { height: 72px; }
