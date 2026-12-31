@@ -53,7 +53,9 @@ export class MetisSettingTab extends PluginSettingTab {
 					void (async () => {
 						b.setDisabled(true);
 						try {
-							await download(best.name, (share) => b.setButtonText(`${Math.round(share * 100)}%`));
+							await download(best.name, (share) => {
+							b.setButtonText(`${Math.round(share * 100)}%`);
+						});
 							await update({ localModel: best.name });
 							new Notice("The model is ready.");
 							this.display();

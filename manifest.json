@@ -1,7 +1,7 @@
 {
 	"id": "metis",
 	"name": "Metis",
-	"version": "1.0.1",
+	"version": "1.0.2",
 	"minAppVersion": "1.8.7",
 	"description": "Learn from your own notes: ask questions, get quizzed, and see how ideas connect. Runs on a local model or on Claude.",
 	"author": "Cyril Marti",
