@@ -162,7 +162,9 @@ To release, raise the version in `manifest.json`, `package.json` and `versions.j
 
 ## Why it exists
 
-It's a small project. I built it because it helps me understand new ideas, and it was never about making money. I share it so it can help other people understand too. The code is here to read: open it in Claude Code and make it work the way you like.
+I created Metis to help me understand the notes I wrote, and to give me a wider way of thinking about the concepts and ideas I want to learn.
+
+It's a small project, and it was never about making money. I share it so it can help other people understand too. The code is here to read: open it in Claude Code and make it work the way you like.
 
 ## Pictures
 
