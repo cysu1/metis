@@ -1,47 +1,135 @@
-<img src="docs/logo.svg" alt="Metis" width="72" height="72">
+<p align="center">
+  <a href="https://metis-learn.framer.website/"><img src="docs/media/hero.webp" alt="You wrote it down. Now understand it. Three white rings turn around pictures from geography and history." width="100%"></a>
+</p>
 
-# Metis
+<p align="center"><img src="docs/logo.svg" alt="" width="64" height="64"></p>
 
-Metis helps you learn from your own Obsidian notes. It explains what you wrote, asks you about it, tells you why an answer is wrong, and comes back to what was still shaky.
+<h1 align="center">Metis</h1>
 
-In the Greek myth, Zeus swallowed Metis, the goddess of clever thinking, and from then on she advised him from inside. This Metis advises you from inside your notes.
+<p align="center"><b>You wrote it down. Now understand it.</b></p>
 
-![Metis explaining a note](docs/ask.png)
+<p align="center">
+  <a href="https://metis-learn.framer.website/"><b>Website</b></a> &nbsp;·&nbsp;
+  <a href="https://community.obsidian.md/plugins/metis"><b>Install for Obsidian</b></a> &nbsp;·&nbsp;
+  <a href="#use-cases">Use cases</a> &nbsp;·&nbsp;
+  <a href="#models">Models</a> &nbsp;·&nbsp;
+  <a href="#questions">Questions</a>
+</p>
 
-## What it does
+<br>
 
-- **Ask.** The button at the bottom right opens Metis over whatever you are looking at. It answers from your notes, adds what they leave out, and names the note it used.
-- **Quiz.** In the same box, Metis goes through ideas from the open note, or from all your notes, with you: a question, your answer, what was missing, an example, the next step. What was shaky comes first the next time.
-- **Explain it yourself.** You explain a note in your own words, and Metis finds the gaps.
-- **Connections.** A board shows what a topic is connected with, and why.
-- **Drawings.** Metis can draw a small picture for an explanation, which you can paste into a note.
-- **Fact check.** Claude checks the claims in a note on the web and gives sources (Claude only).
+**Metis helps you understand ideas better and actually learn them.** It lives in [Obsidian](https://obsidian.md), the app for your notes, and is made for students and anyone who loves to learn.
 
-![A quiz in the Metis box](docs/quiz.png)
+Writing something down is not the same as understanding it. Metis takes the notes you already have and helps you think them through.
 
-![The board of connections](docs/connections.png)
+Open a note and ask. Metis explains the idea in simple words, draws what is hard to picture, then asks you questions until you can explain it yourself. What you find hard comes back later, until it stays.
 
-Metis never changes your notes by itself. The only files it creates are ones you ask for: an answer you insert, a drawing you paste, or an empty note from the board.
+<p align="center">
+  <a href="https://metis-learn.framer.website/"><img src="docs/media/film.webp" alt="Metis inside Obsidian: a note is open, someone asks how a system works, Metis thinks, explains it with a bathtub and draws it." width="100%"></a>
+</p>
 
-## Set up
+## Use cases
 
-Metis needs a model that answers. Choose one in **Settings → Metis → Model**.
+### Ask
 
-### A model on your computer (default, free)
+You ask Metis about your note. It answers, draws a picture, and the picture goes into the note.
 
-1. Install [Ollama](https://ollama.com/download) and open it.
-2. In the settings of Metis, download the suggested model. It is 4 to 18 GB, depending on your memory; 16 GB of memory or more is recommended.
+<p align="center">
+  <a href="https://metis-learn.framer.website/"><img src="docs/media/ask.webp" alt="Metis answers a question about a note and draws a picture for it" width="100%"></a>
+</p>
 
-Your notes and questions stay on your computer.
+### Explore
 
-### Claude
+Metis explains the note. One click on a suggested question goes deeper.
 
-You need [Claude Code](https://code.claude.com/docs/en/setup) and a Claude account that includes it, such as Pro or Max. No API key is needed.
+<p align="center">
+  <a href="https://metis-learn.framer.website/"><img src="docs/media/explore.webp" alt="Metis explains a note and answers a follow-up question" width="100%"></a>
+</p>
 
-1. Install Claude Code, open the terminal, run `claude` and sign in.
-2. In the settings of Metis, choose a Claude model and press **Test connection**.
+### Visualize
+
+Metis turns feedback loops into a moving diagram inside the note.
+
+<p align="center">
+  <a href="https://metis-learn.framer.website/"><img src="docs/media/visualize.webp" alt="Metis draws two feedback loops as a moving diagram" width="100%"></a>
+</p>
+
+### Write
+
+Metis writes a short quote from the note. You copy it and paste it into your note.
+
+<p align="center">
+  <a href="https://metis-learn.framer.website/"><img src="docs/media/write.webp" alt="Metis writes a short quote and it is pasted into the note" width="100%"></a>
+</p>
+
+### Practice
+
+Metis asks questions about the notes and shows which ideas have stuck. Or you explain a note in your own words, and Metis finds the gaps.
+
+<p align="center">
+  <a href="https://metis-learn.framer.website/"><img src="docs/media/practice.webp" alt="Metis asks questions about feedback loops and shows which ideas have stuck" width="60%"></a>
+</p>
+
+### Connect
+
+A board shows what a topic is connected with, and why.
+
+<p align="center"><img src="docs/connections.png" alt="The board of connections" width="100%"></p>
+
+With Claude, Metis can also check the claims in a note on the web and give sources.
+
+<sub>The videos show an earlier version with German buttons. The version you install has an English interface and no voice input.</sub>
+
+## Models
+
+Works with open-source and closed models.
+
+| | Models | What it costs | Where your notes go |
+| --- | --- | --- | --- |
+| **Open source** | Gemma, Qwen, Mistral and others | Free | They stay on your computer |
+| **Closed** | Claude Opus, Sonnet, Haiku | Needs a paid Claude plan | Your question and the matching notes go to Anthropic |
+
+## Installation
+
+### 1. Add it to Obsidian
+
+Open [Metis in the Obsidian directory](https://community.obsidian.md/plugins/metis), click **Add to Obsidian**, install it and switch it on.
+
+<details>
+<summary>Install by hand</summary>
+<br>
+
+Download `main.js`, `manifest.json` and `styles.css` from the [latest release](https://github.com/cysu1/metis/releases/latest) into a new folder `.obsidian/plugins/metis` in your vault, then restart Obsidian and switch Metis on under **Settings → Community plugins**. With the plugin [BRAT](https://github.com/TfTHacker/obsidian42-brat) you can instead add `cysu1/metis` as a beta plugin.
+
+</details>
+
+### 2. Choose a model
+
+Choose one in **Settings → Metis → Model**.
+
+**Open source, free.** Install [Ollama](https://ollama.com/download) and open it. In the settings of Metis, download the suggested model. It is 4 to 18 GB, depending on your memory; 16 GB of memory or more is recommended.
+
+**Claude, paid plan.** Install [Claude Code](https://code.claude.com/docs/en/setup), open the terminal, run `claude` and sign in with an account that includes it, such as Pro or Max. In the settings of Metis, choose a Claude model and press **Test connection**. No API key is needed.
 
 Metis starts the Claude Code on your computer, and what you ask counts towards the usage limits of your plan. Metis never sees or stores your login. Anthropic decides how third-party use of a plan is counted and may change that; a local model does not depend on it.
+
+### 3. Ask your first question
+
+Open a note, click the Metis button at the bottom right and ask: **Quiz me on this note.**
+
+## Questions
+
+**Can Metis be wrong?**<br>
+Yes, like every AI. Each answer names the note it used, so you can check it there. Drawings carry a reminder too.
+
+**Why should I use Metis?**<br>
+A chatbot starts from zero. Metis starts from what you wrote. It also asks you questions back, so you do the thinking and remember more.
+
+**Does Metis change my notes?**<br>
+Never by itself. The only files it creates are ones you ask for: an answer you insert, a drawing you paste, or an empty note from the board.
+
+**Where does the name Metis come from?**<br>
+Metis is the Greek goddess of clever thinking. In the myth, Zeus swallowed her, and from then on she advised him from within. This Metis advises you from within your notes.
 
 ## Privacy and network use
 
@@ -56,14 +144,9 @@ By default Metis may use every note in the vault. Limit it to certain folders, o
 ## Good to know
 
 - Desktop only. Metis was developed on macOS and tested on Linux. It should work on Windows, but has not been tested there.
-- Models make mistakes. Check what matters.
 - Metis answers in the language you ask in. The interface is in English, and some shortcuts, such as recognising "explain" or "quiz me", work best in English.
 - Under **Settings → Metis → Instructions to Metis** you can write what you want to learn and how Metis should explain.
 - Metis is a learning tool and no substitute for advice or help from people.
-
-## Install by hand
-
-Until Metis is in the community directory: download `main.js`, `manifest.json` and `styles.css` from the [latest release](https://github.com/cysu1/metis/releases/latest) into a new folder `.obsidian/plugins/metis` in your vault, then restart Obsidian and switch Metis on under **Settings → Community plugins**. With the plugin [BRAT](https://github.com/TfTHacker/obsidian42-brat) you can instead add `cysu1/metis` as a beta plugin.
 
 ## Development
 
@@ -76,6 +159,14 @@ npm run build
 ```
 
 To release, raise the version in `manifest.json`, `package.json` and `versions.json` and push a tag with exactly that version. The workflow builds the plugin and attaches the files to a release.
+
+## Why it exists
+
+It's a small project. I built it because it helps me understand new ideas, and it was never about making money. I share it so it can help other people understand too. The code is here to read: open it in Claude Code and make it work the way you like.
+
+## Pictures
+
+The pictures in the opening animation are public domain or CC0: [Earth](https://images.nasa.gov/details/as17-148-22727) by NASA and an [Athenian tetradrachm](https://clevelandart.org/art/1920.267.b) from the Cleveland Museum of Art.
 
 ## Licence
 
