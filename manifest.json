@@ -1,9 +1,9 @@
 {
 	"id": "metis",
 	"name": "Metis",
-	"version": "1.0.3",
+	"version": "1.0.4",
 	"minAppVersion": "1.8.7",
-	"description": "Learn from your own notes: ask questions, get quizzed, and see how ideas connect. Runs on a local model or on Claude.",
+	"description": "Learn from your notes with AI: ask questions, explore related topics, visualize ideas, write down what matters and practice with quizzes. Use free open-source models with Ollama, or Claude.",
 	"author": "Cyril Marti",
 	"authorUrl": "https://github.com/cysu1",
 	"isDesktopOnly": true
