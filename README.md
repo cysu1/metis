@@ -14,11 +14,14 @@
 
 <br>
 
-**Metis helps you understand ideas better and actually learn them.** It lives in [Obsidian](https://obsidian.md), the app for your notes, and is made for students and anyone who loves to learn.
+**Metis helps you understand your notes and remember them.** Whether you study for an exam, learn something new for work or are simply curious: it turns what you wrote down into something you can explain.
 
-Writing something down is not the same as understanding it. Metis takes the notes you already have and helps you think them through.
+- **Stuck on an idea?** It explains it in simple words, with an example.
+- **Hard to picture?** It draws it for you.
+- **Lost in many notes?** It shows how your ideas belong together.
+- **Not sure you know it?** It quizzes you, and brings back what you find hard.
 
-Open a note and ask. Metis explains the idea in simple words, draws what is hard to picture, then asks you questions until you can explain it yourself. What you find hard comes back later, until it stays.
+It lives in [Obsidian](https://obsidian.md), the free app for your notes, and works with the notes you already have. Use it for free with open-source models on your computer, or with your Claude plan.
 
 <p align="center"><img src="docs/demo/film.webp" alt="Metis in Obsidian answers a question about a note, draws the answer, shows how ideas connect and asks questions back." width="100%"></p>
 
