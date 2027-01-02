@@ -148,10 +148,6 @@ I created Metis to help me understand the notes I wrote, and to give me a wider 
 
 It's a small project, and it was never about making money. I share it so it can help other people understand too. The code is here to read: open it in Claude Code and make it work the way you like.
 
-## Pictures
-
-The pictures in the opening animation are public domain or CC0: [Earth](https://images.nasa.gov/details/as17-148-22727) by NASA and an [Athenian tetradrachm](https://clevelandart.org/art/1920.267.b) from the Cleveland Museum of Art.
-
 ## Licence
 
 Metis is source-available under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0), © 2026 Cyril Marti. It is free to use, change and share for noncommercial purposes, and the licence and copyright notice must stay with any copy. Commercial use needs the author's permission. This is not an OSI open-source licence. Bundled third-party code keeps its own licence, see [THIRD-PARTY-LICENSES.md](THIRD-PARTY-LICENSES.md). Metis is an independent project and is not made or endorsed by Obsidian, Anthropic or Ollama.
