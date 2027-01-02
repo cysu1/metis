@@ -1,7 +1,3 @@
-<p align="center">
-  <a href="https://metis-learn.framer.website/"><img src="docs/media/hero.webp" alt="You wrote it down. Now understand it. Three white rings turn around pictures from geography and history." width="100%"></a>
-</p>
-
 <p align="center"><img src="docs/logo.svg" alt="" width="64" height="64"></p>
 
 <h1 align="center">Metis</h1>
@@ -24,65 +20,51 @@ Writing something down is not the same as understanding it. Metis takes the note
 
 Open a note and ask. Metis explains the idea in simple words, draws what is hard to picture, then asks you questions until you can explain it yourself. What you find hard comes back later, until it stays.
 
-<p align="center">
-  <a href="https://metis-learn.framer.website/"><img src="docs/media/film.webp" alt="Metis inside Obsidian: a note is open, someone asks how a system works, Metis thinks, explains it with a bathtub and draws it." width="100%"></a>
-</p>
+<p align="center"><img src="docs/demo/film.webp" alt="Metis in Obsidian answers a question about a note, draws the answer, shows how ideas connect and asks questions back." width="100%"></p>
+
+<p align="center"><sub>Demo: real interface, answers written in advance, waiting times shortened. This applies to this video and the five under Use cases.</sub></p>
 
 ## Use cases
 
 ### Ask
 
-You ask Metis about your note. It answers, draws a picture, and the picture goes into the note.
+**You wrote it down, but do you understand it?** Ask Metis about your note. It explains the idea in simple words, with an example you can picture, and names the note it used.
 
-<p align="center">
-  <a href="https://metis-learn.framer.website/"><img src="docs/media/ask.webp" alt="Metis answers a question about a note and draws a picture for it" width="100%"></a>
-</p>
+<p align="center"><img src="docs/demo/ask.webp" alt="A note about entropy is open. Metis explains what it means with a tidy and a messy desk." width="100%"></p>
 
 ### Explore
 
-Metis explains the note. One click on a suggested question goes deeper.
+**Where does this idea lead?** See what it is connected with: your own notes, and ideas you don't have yet. Click one to see why they belong together.
 
-<p align="center">
-  <a href="https://metis-learn.framer.website/"><img src="docs/media/explore.webp" alt="Metis explains a note and answers a follow-up question" width="100%"></a>
-</p>
+<p align="center"><img src="docs/demo/explore.webp" alt="A board around the topic habit loop. A click on willpower explains how the two belong together." width="100%"></p>
 
 ### Visualize
 
-Metis turns feedback loops into a moving diagram inside the note.
+**Some things are hard to put into words.** Let Metis draw them. Drawings can move, and you can copy them into your note.
 
-<p align="center">
-  <a href="https://metis-learn.framer.website/"><img src="docs/media/visualize.webp" alt="Metis draws two feedback loops as a moving diagram" width="100%"></a>
-</p>
+<p align="center"><img src="docs/demo/visualize.webp" alt="Metis draws an ambulance with its sound waves, packed in front and stretched behind, as a moving picture." width="100%"></p>
 
 ### Write
 
-Metis writes a short quote from the note. You copy it and paste it into your note.
+**Only rough notes?** Ask for clear sentences, and put them into your note with one click.
 
-<p align="center">
-  <a href="https://metis-learn.framer.website/"><img src="docs/media/write.webp" alt="Metis writes a short quote and it is pasted into the note" width="100%"></a>
-</p>
+<p align="center"><img src="docs/demo/write.webp" alt="Metis turns rough notes about spaced repetition into clear sentences and inserts them into the note." width="100%"></p>
 
 ### Practice
 
-Metis asks questions about the notes and shows which ideas have stuck. Or you explain a note in your own words, and Metis finds the gaps.
+**Do you really know it?** Metis asks you, shows what was missing and lets you try again. Or you explain a note in your own words, and Metis finds the gaps.
 
-<p align="center">
-  <a href="https://metis-learn.framer.website/"><img src="docs/media/practice.webp" alt="Metis asks questions about feedback loops and shows which ideas have stuck" width="60%"></a>
-</p>
-
-### Connect
-
-A board shows what a topic is connected with, and why.
-
-<p align="center"><img src="docs/connections.png" alt="The board of connections" width="100%"></p>
+<p align="center"><img src="docs/demo/practice.webp" alt="Metis asks when to repeat something, corrects the answer, asks again and keeps the idea in one sentence." width="100%"></p>
 
 With Claude, Metis can also check the claims in a note on the web and give sources.
 
-<sub>The videos show an earlier version with German buttons. The version you install has an English interface and no voice input.</sub>
-
 ## Models
 
-Works with open-source and closed models.
+Works with open-source and closed models. Click the name of the model in Metis to change who answers.
+
+<p align="center"><img src="docs/demo/models.webp" alt="The model in Metis is switched from Claude Opus to Qwen 3.5, which then explains a note about inflation." width="100%"></p>
+
+<p align="center"><sub>Real answer by qwen3.5:4b on a local computer, waiting time shortened.</sub></p>
 
 | | Models | What it costs | Where your notes go |
 | --- | --- | --- | --- |
